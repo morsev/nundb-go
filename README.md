@@ -9,6 +9,12 @@ Zero-dependency, pure-Go client driver for [NunDB](https://github.com/mateusfrei
 - **Full core protocol**: `Auth`, `UseDB`, `CreateDB`, `Keys` (globbing), `Get`, `GetSafe`, `Set`, `SetSafe`, `Remove`, `Increment`, `Snapshot`, `ListDBs`, and real-time `Watch`
 - **Context-aware timeouts** and command-injection sanitization
 
+## Install
+
+```bash
+go get github.com/morsev/nundb-go
+```
+
 ## Usage
 
 ```go
